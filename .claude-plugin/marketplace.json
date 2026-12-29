@@ -1,0 +1,13 @@
+{
+  "name": "tidy-chats",
+  "owner": { "name": "behruzbuilds" },
+  "metadata": { "description": "Tidy up Claude Code chats", "version": "0.1.0" },
+  "plugins": [
+    {
+      "name": "tidy-chats",
+      "source": "./plugins/tidy-chats",
+      "description": "Names chats after the real work, saves unfinished work to a handoff file, archives only what you approve",
+      "version": "0.1.0"
+    }
+  ]
+}

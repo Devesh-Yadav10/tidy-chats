@@ -1,0 +1,8 @@
+{
+  "name": "tidy-chats",
+  "version": "0.1.0",
+  "description": "Tidies up Claude Code chats: names them after the real work, saves unfinished work to a handoff file, and archives only what you approve. Points out code that was never committed or pushed.",
+  "author": { "name": "behruzbuilds", "url": "https://github.com/behruzbuilds" },
+  "license": "MIT",
+  "keywords": ["sessions", "chats", "rename", "archive", "handoff", "context", "uzbek"]
+}
