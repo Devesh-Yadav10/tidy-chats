@@ -1,17 +1,10 @@
 # tidy-chats
 
-A Claude Code plugin for when you have a hundred chats called "continue" and "check this".
+**A Claude Code plugin that names your chats after the real work, saves unfinished work before the context runs out, and archives old sessions only when you agree.**
+
+![Left: a list of chats called "continue", "push it" and "can you check this". Right: the same chats named "Shop: checkout page redesign" and "Thesis: survey results", with one saved to HANDOFF.md.](assets/before-after.png)
 
 [O‘zbekcha](README.uz.md)
-
-It reads your chats and then, step by step with you:
-
-1. **Finds** which chats are full, finished or unclear.
-2. **Names** them after the real work: `Shop: checkout page redesign`.
-3. **Saves unfinished work** to a one-page handoff file, checked against the actual code, so a new chat can carry on.
-4. **Archives** the ones you approve. Nothing is deleted.
-
-It also tells you about work that exists only on your computer: changes never committed, commits never pushed, a damaged git folder.
 
 ## Install
 
@@ -22,7 +15,22 @@ In Claude Code:
 /plugin install tidy-chats@tidy-chats
 ```
 
-Then open a new chat and say "tidy up my chats". You need [Node.js](https://nodejs.org) 18 or newer. Git is optional.
+Then open a new chat and say **"tidy up my chats"**. You need [Node.js](https://nodejs.org) 18 or newer. Git is optional.
+
+## What it does
+
+1. **Finds** the chats that are full, finished or unclear.
+2. **Renames sessions** by project and task: `Shop: checkout page redesign`.
+3. **Writes a handoff file** for unfinished work, one page, checked against the actual code. A new chat reads it and carries on.
+4. **Archives** the chats you approve. Nothing is deleted.
+
+It also points out work that exists only on your computer: changes never committed, commits never pushed, a damaged git folder.
+
+You can ask for one step only:
+
+- "Rename my chats, don't archive anything"
+- "This project's chat has a full context, write a handoff file"
+- "Which chats have work I never pushed?"
 
 ## Where it works
 
@@ -51,6 +59,8 @@ node plugins/tidy-chats/scripts/chats.mjs scan --days 30
 node plugins/tidy-chats/scripts/chats.mjs show <id>
 ```
 
-Tests: `node --test tests/chats.test.mjs`
+## Help out
+
+Trying it on your own chats and [telling what went wrong](https://github.com/behruzbuilds/tidy-chats/issues) helps the most. For code, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 MIT license.

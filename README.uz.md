@@ -1,6 +1,8 @@
 # tidy-chats
 
-"davom etamiz" va "tekshirib ber" degan yuzta chatingiz bo‘lsa, shu Claude Code plagini ularni tartibga keltiradi.
+**Claude Code plagini: chatlarni haqiqiy ishga qarab nomlaydi, kontekst to‘lmasdan tugamagan ishni saqlaydi va eskilarini faqat ruxsatingiz bilan arxivlaydi.**
+
+![Chapda "continue", "push it" degan chatlar ro‘yxati, o‘ngda o‘sha chatlar "Shop: checkout page redesign" kabi tushunarli nomlar bilan.](assets/before-after.png)
 
 [English](README.md)
 

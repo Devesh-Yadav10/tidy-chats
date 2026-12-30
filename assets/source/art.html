@@ -1,0 +1,100 @@
+<!doctype html>
+<!-- Source of the images in this repository. Open with #icon, #compare or #social. render.mjs saves them as PNG. -->
+<html lang="en">
+<meta charset="utf-8">
+<title>tidy-chats artwork</title>
+<style>
+  :root { --yellow: #ffc933; --ink: #1b1a17; --paper: #fff; --quiet: #77736a; --line: #e9e5da; --soft: #f6f3ea; --green: #1d7a4c; --red: #b8402a; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+  section { display: none; position: relative; overflow: hidden; background: var(--yellow); }
+  section:target { display: block; }
+
+  #icon { width: 1024px; height: 1024px; }
+  #icon svg { display: block; width: 100%; height: 100%; }
+
+  #compare { width: 1600px; height: 760px; padding: 64px 72px 0; }
+  .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; height: 100%; }
+  h2 { font-size: 40px; font-weight: 700; letter-spacing: -.02em; margin-bottom: 26px; }
+  .list { background: var(--paper); border-radius: 26px 26px 0 0; padding: 20px 20px 0; height: 100%; box-shadow: 0 2px 0 rgb(27 26 23 / .12), 0 24px 50px -22px rgb(74 52 0 / .5); }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 66px; padding: 0 18px; border-radius: 14px; font-size: 25px; white-space: nowrap; }
+  .row + .row { margin-top: 4px; }
+  .row b { font-weight: 650; }
+  .row small { font-size: 19px; color: var(--quiet); }
+  .row.on { background: var(--soft); }
+  .tag { font-size: 18px; font-weight: 600; padding: 5px 12px; border-radius: 99px; }
+  .tag.full { color: var(--red); background: #fbe9e4; }
+  .tag.saved { color: var(--green); background: #e3f3ea; }
+  .rule { height: 1px; background: var(--line); margin: 14px 18px; }
+  .note { color: var(--quiet); font-size: 22px; padding: 6px 18px; }
+
+  #social { width: 1280px; height: 640px; }
+  #social .mark { position: absolute; left: 76px; top: 72px; width: 104px; height: 104px; border-radius: 26px; overflow: hidden; background: var(--ink); }
+  #social .mark svg { width: 100%; height: 100%; display: block; }
+  #social h1 { position: absolute; left: 76px; top: 226px; width: 560px; font-size: 74px; line-height: 1.02; letter-spacing: -.035em; font-weight: 750; }
+  #social p { position: absolute; left: 76px; top: 486px; width: 500px; font-size: 28px; line-height: 1.35; }
+  #social .list { position: absolute; left: 676px; top: 84px; width: 700px; height: 600px; }
+  #social .row { height: 74px; }
+</style>
+
+<svg width="0" height="0" style="position:absolute">
+  <!-- Three rows in a speech bubble: two are in line, the third is just being put straight. -->
+  <symbol id="mark" viewBox="0 0 1024 1024">
+    <path fill="var(--bubble)" d="M300 196h424a116 116 0 0 1 116 116v330a116 116 0 0 1-116 116H508L344 878a20 20 0 0 1-32-16V758h-12a116 116 0 0 1-116-116V312a116 116 0 0 1 116-116Z"/>
+    <g fill="var(--rows)">
+      <rect x="282" y="300" width="460" height="74" rx="37"/>
+      <rect x="282" y="440" width="350" height="74" rx="37"/>
+      <rect x="282" y="572" width="412" height="74" rx="37" transform="rotate(8 282 609)"/>
+    </g>
+  </symbol>
+</svg>
+
+<section id="icon"><svg style="--bubble:#1b1a17;--rows:#ffc933"><use href="#mark"/></svg></section>
+
+<section id="compare">
+  <div class="columns">
+    <div>
+      <h2>Before</h2>
+      <div class="list">
+        <div class="row"><span>continue</span><small>2h</small></div>
+        <div class="row"><span>continue</span><small>5h</small></div>
+        <div class="row on"><span>1. B, 2. A</span><small>yesterday</small></div>
+        <div class="row"><span>can you check this</span><small>yesterday</small></div>
+        <div class="row"><span>push it</span><small>2d</small></div>
+        <div class="row"><span>get the latest version</span><small>3d</small></div>
+        <div class="row"><span>is everything on the server</span><small>4d</small></div>
+        <div class="row"><span>what were we doing here</span><small>6d</small></div>
+      </div>
+    </div>
+    <div>
+      <h2>After</h2>
+      <div class="list">
+        <div class="row"><span><b>Blog:</b> first six posts</span><small>5h</small></div>
+        <div class="row"><span><b>Shop:</b> bot messages</span><small>2h</small></div>
+        <div class="row on"><span><b>Shop:</b> checkout page redesign</span><span class="tag saved">saved to HANDOFF.md</span></div>
+        <div class="row"><span><b>Shop:</b> security review</span><small>2d</small></div>
+        <div class="row"><span><b>Thesis:</b> survey results</span><span class="tag full">context 92% full</span></div>
+        <div class="row"><span><b>Thesis:</b> chapter 2 sources</span><small>4d</small></div>
+        <div class="rule"></div>
+        <div class="note">2 finished chats archived, after you said yes</div>
+        <div class="note">Found on the way: 5 commits in Blog were never pushed</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="social">
+  <div class="mark"><svg style="--bubble:#ffc933;--rows:#1b1a17"><use href="#mark"/></svg></div>
+  <h1>Name, save and archive your chats</h1>
+  <p>tidy-chats, a plugin for Claude Code</p>
+  <div class="list">
+    <div class="row"><span><b>Blog:</b> first six posts</span></div>
+    <div class="row"><span><b>Shop:</b> bot messages</span></div>
+    <div class="row on"><span><b>Shop:</b> checkout page redesign</span></div>
+    <div class="row"><span><b>Shop:</b> security review</span></div>
+    <div class="row"><span><b>Thesis:</b> survey results</span></div>
+    <div class="row"><span><b>Thesis:</b> chapter 2 sources</span></div>
+    <div class="row"><span><b>Travel:</b> tickets and dates</span></div>
+  </div>
+</section>
+</html>
